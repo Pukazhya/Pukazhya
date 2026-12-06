@@ -43,15 +43,6 @@ Git • GitHub • Maven • Postman • VS Code
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Pukazhya&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" height="165" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Pukazhya&layout=compact&theme=transparent&hide_border=true" height="165" />
-</p>
-
----
-
 ## 📫 Connect
 
 - 📧 **Email:** **pukazhyap07@gmail.com**
